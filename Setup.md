@@ -27,7 +27,8 @@ To use DudeBot.NET, you'll need a Nintendo Switch with custom firmware and [sys-
 1.  Go to the **Discord Settings** section.
 2.  Provide your **Discord Bot Token**.
 3.  Set the **Roles** that are allowed to use the trade commands.
-4.  Restart the bot to apply changes.
+4.  (Optional) Configure the **AI Chatbot Settings** (Requires Hugging Face API Key). See [AI Chatbot](AI-Chatbot) for details.
+5.  Restart the bot to apply changes.
 
 ### Twitch/YouTube Integration
 1.  Navigate to the **Social Settings** section.

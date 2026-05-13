@@ -7,6 +7,7 @@
 - **Multi-Game Support:** Automate tasks in Sword/Shield (SWSH), Brilliant Diamond/Shining Pearl (BDSP), Legends: Arceus (LA), Scarlet/Violet (SV), Legends: Z-A (PLZA), and Let's Go Pikachu/Eevee (LGPE).
 - **Advanced Trading:** FlexTrade, LinkTrade, SurpriseTrade, Cloning, and Data Dumping.
 - **Encounter Automation:** Soft resets, Egg fetching, Fossil revival, and Legend resets.
+- **AI Chatbot:** Intelligent assistant powered by Hugging Face (v6.2.0+). See [AI Chatbot Integration](AI-Chatbot).
 - **Rich Interfaces:** 
   - **WinForms GUI** for local management.
   - **Discord Bot** for remote queue and trade management.
