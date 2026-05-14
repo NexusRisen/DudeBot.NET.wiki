@@ -6,6 +6,8 @@ DudeBot.NET features a powerful AI chatbot powered by Hugging Face's Inference A
 
 - **Natural Language Requests**: Ask for Pokémon naturally (e.g., "@DudeBot, can I have a competitive Mewtwo?").
 - **Conversation History (v6.2.1+)**: I remember the last 10 messages in our conversation, so you can ask follow-up questions like "Make it shiny instead" or "Change its held item".
+- **Real-Time PKHeX Integration (v6.2.1+)**: The AI now "reads" actual game data! Before generating a response, the bot extracts legal abilities and metadata for the requested Pokémon directly from `PKHeX.Core` and provides it to the AI as a reference.
+- **ALM Override Awareness (v6.2.1+)**: The AI is trained to use `~` RegenTemplate overrides (e.g., `~Ball: Luxury Ball`) to ensure 100% legal generation for specific user requirements.
 - **Expert Knowledge**: The AI is trained on Pokémon competitive play (Smogon/VGC), historical events, and legality.
 - **Automated Queueing**: If the AI provides a valid Showdown set, it will ask if you want to be added to the queue.
 - **Legality Guard**: All AI-generated Pokémon are verified by the internal PKHeX.Core engine. If a set is illegal (e.g., shiny-locked), the AI is automatically asked to fix it before you are queued.
