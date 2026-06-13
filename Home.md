@@ -10,7 +10,7 @@
 - **AI Chatbot:** Intelligent assistant powered by Hugging Face (v6.2.0+). See [AI Chatbot Integration](AI-Chatbot).
 - **Rich Interfaces:** 
   - **WinForms GUI** for local management.
-  - **Discord Bot** for remote queue and trade management.
+  - **Discord, Kook, & Slack Bots** for remote queue and trade management.
   - **Twitch/YouTube** integration for distribution announcements.
 
 ## Supported Games Matrix

@@ -1,6 +1,6 @@
-# Discord Bot Commands
+# Discord, Kook, & Slack Commands
 
-The Discord bot allows users to remotely interact with the WinForms GUI and manage their trade requests.
+The bot allows users to remotely interact with the WinForms GUI and manage their trade requests across Discord, Kook, and Slack workspaces natively.
 
 ## General Commands
 - `$trade [set]` or `$t [set]`: Queues a trade using a Showdown Set.
