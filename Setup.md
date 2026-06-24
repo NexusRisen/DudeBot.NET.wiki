@@ -1,17 +1,17 @@
 # Setup & Configuration
 
-To use DudeBot.NET, you'll need a Nintendo Switch with custom firmware and [sys-botbase](https://github.com/olliz0r/sys-botbase) installed.
+To use NexusBot.NET, you'll need a Nintendo Switch with custom firmware and [sys-botbase](https://github.com/olliz0r/sys-botbase) installed.
 
 ## Prerequisites
 
 1.  **Hacked Nintendo Switch:** Must be running Atmosphere or another CFW.
 2.  **sys-botbase:** A background service on the Switch that allows remote control over USB or WiFi.
-3.  **Windows PC:** To run the DudeBot.NET application.
+3.  **Windows PC:** To run the NexusBot.NET application.
 4.  **.NET Desktop Runtime:** Ensure you have the latest .NET runtime installed.
 
 ## Installation
 
-1.  Download the latest release of DudeBot.NET.
+1.  Download the latest release of NexusBot.NET.
 2.  Extract the files to a folder on your PC.
 3.  Open `SysBot.Pokemon.WinForms.exe`.
 

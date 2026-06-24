@@ -1,6 +1,6 @@
-# Welcome to DudeBot.NET!
+# Welcome to NexusBot.NET!
 
-**DudeBot.NET** is a powerful sys-botbase client designed for remote control automation of Nintendo Switch consoles. This project is a specialized fork of [SysBot.NET](https://github.com/PKHeX/SysBot.NET), focused on providing robust features for Pokémon automation across multiple generations.
+**NexusBot.NET** is a powerful sys-botbase client designed for remote control automation of Nintendo Switch consoles. This project is a specialized fork of [SysBot.NET](https://github.com/PKHeX/SysBot.NET), focused on providing robust features for PokÃ©mon automation across multiple generations.
 
 ## Key Features
 
@@ -17,17 +17,17 @@
 
 | Game | Trading | Encounters | Raids | Remote Control |
 |---|---|---|---|---|
-| **SWSH** | ✅ Full | ✅ Full | ✅ Yes | ✅ Yes |
-| **SV** | ✅ Yes | ❌ No | ❌ No | ✅ Yes |
-| **BDSP** | ✅ Yes | ❌ No | ❌ No | ✅ Yes |
-| **LA** | ✅ Yes | ❌ No | ❌ No | ✅ Yes |
-| **PLZA** | ✅ Yes | ❌ No | ❌ No | ✅ Yes |
-| **LGPE** | ✅ Yes | ❌ No | ❌ No | ✅ Yes |
+| **SWSH** | âœ… Full | âœ… Full | âœ… Yes | âœ… Yes |
+| **SV** | âœ… Yes | âŒ No | âŒ No | âœ… Yes |
+| **BDSP** | âœ… Yes | âŒ No | âŒ No | âœ… Yes |
+| **LA** | âœ… Yes | âŒ No | âŒ No | âœ… Yes |
+| **PLZA** | âœ… Yes | âŒ No | âŒ No | âœ… Yes |
+| **LGPE** | âœ… Yes | âŒ No | âŒ No | âœ… Yes |
 
 For more details on each game's features, see the [Supported Games](Supported-Games) page.
 
 ## Getting Started
 
-Visit the [Setup](Setup) page to learn how to install and configure DudeBot.NET for your Switch console.
+Visit the [Setup](Setup) page to learn how to install and configure NexusBot.NET for your Switch console.
 
 If you encounter any issues, check the [Troubleshooting](Troubleshoot) guide.

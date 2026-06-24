@@ -1,6 +1,6 @@
 # Supported Games & Features
 
-DudeBot.NET provides a variety of routines for each supported game.
+NexusBot.NET provides a variety of routines for each supported game.
 
 ## Sword & Shield (SWSH)
 SWSH has the most extensive feature set.
