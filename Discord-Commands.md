@@ -13,8 +13,7 @@ The Discord bot allows users to remotely interact with the WinForms GUI and mana
 - `$medals`: Shows your current trade count and medal status.
 
 ## Information Commands
-- `$listevents`: Lists available event files.
-- `$eventrequest [index]`: Requests a specific event Pokémon from the bot's library.
+
 
 ## Management Commands (Admin/Sudo Only)
 - `$tradeList`: Lists all users currently in the trade queue.
