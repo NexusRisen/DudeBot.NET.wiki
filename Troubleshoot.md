@@ -25,7 +25,7 @@ This error occurs when the bot cannot reach your Nintendo Switch.
 
 ### Trading Errors
 - **Box 1:** Most routines expect the bot to start in **Box 1, Slot 1**.
-- **Internet Connection:** Ensure your Switch is connected to the Internet (Link Trade requires Y-Comm/PokÃ© Portal to be online).
+- **Internet Connection:** Ensure your Switch is connected to the Internet (Link Trade requires Y-Comm/Pokémon Portal to be online).
 - **Nintendo Switch Online:** A valid NSO subscription is required for online trading.
 
 ## Discord Bot Issues

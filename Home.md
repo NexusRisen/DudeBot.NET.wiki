@@ -1,6 +1,6 @@
 # Welcome to NexusBot.NET!
 
-**NexusBot.NET** is a powerful sys-botbase client designed for remote control automation of Nintendo Switch consoles. This project is a specialized fork of [SysBot.NET](https://github.com/PKHeX/SysBot.NET), focused on providing robust features for PokÃ©mon automation across multiple generations.
+**NexusBot.NET** is a powerful sys-botbase client designed for remote control automation of Nintendo Switch consoles. This project is a specialized fork of [SysBot.NET](https://github.com/PKHeX/SysBot.NET), focused on providing robust features for Pokémon automation across multiple generations.
 
 ## Key Features
 
@@ -13,16 +13,16 @@
   - **Discord, Kook, & Stoat Bots** for remote queue and trade management.
   - **Twitch/YouTube** integration for distribution announcements.
 
-## Supported Games Matrix
+## Supported Games Chart
 
 | Game | Trading | Encounters | Raids | Remote Control |
 |---|---|---|---|---|
-| **SWSH** | âœ… Full | âœ… Full | âœ… Yes | âœ… Yes |
-| **SV** | âœ… Yes | âŒ No | âŒ No | âœ… Yes |
-| **BDSP** | âœ… Yes | âŒ No | âŒ No | âœ… Yes |
-| **LA** | âœ… Yes | âŒ No | âŒ No | âœ… Yes |
-| **PLZA** | âœ… Yes | âŒ No | âŒ No | âœ… Yes |
-| **LGPE** | âœ… Yes | âŒ No | âŒ No | âœ… Yes |
+| **SWSH** | ✅ Full | ✅ Full | ✅ Yes | ✅ Yes |
+| **SV** | ✅ Yes | ❌ No | ❌ No | ✅ Yes |
+| **BDSP** | ✅ Yes | ❌ No | ❌ No | ✅ Yes |
+| **LA** | ✅ Yes | ❌ No | ❌ No | ✅ Yes |
+| **PLZA** | ✅ Yes | ❌ No | ❌ No | ✅ Yes |
+| **LGPE** | ✅ Yes | ❌ No | ❌ No | ✅ Yes |
 
 For more details on each game's features, see the [Supported Games](Supported-Games) page.
 
