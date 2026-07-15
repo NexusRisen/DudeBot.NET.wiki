@@ -26,7 +26,7 @@ To enable the AI chatbot:
     *   Paste your **Hugging Face API Key**.
     *   Set **Enable AI Chatbot** to `True`.
 3.  **Model Selection & Advanced Tuning**:
-    *   **Model**: By default, the bot uses `meta-llama/Meta-Llama-3-8B-Instruct`.
+    *   **Model**: By default, the bot uses `Qwen/Qwen2.5-7B-Instruct`.
     *   **Max Tokens (v6.2.1+)**: Controls the maximum length of the AI's response (default: 800).
     *   **Temperature (v6.2.1+)**: Adjusts creativity (0.0 = deterministic, 1.0 = highly creative). Default: 0.7.
     *   **Top P (v6.2.1+)**: Fine-tunes word diversity via nucleus sampling. Default: 0.9.
